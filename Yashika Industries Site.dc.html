@@ -1,0 +1,729 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet data-dc-atomics>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="_ds/organic-87eab972-e418-45f4-9786-b12cbda7f347/styles.css">
+<script src="_ds/organic-87eab972-e418-45f4-9786-b12cbda7f347/_ds_bundle.js"></script>
+<script src="./image-slot.js"></script>
+<style>
+html{scroll-behavior:smooth}
+section[id],footer[id]{scroll-margin-top:104px}
+body{margin:0;background:var(--color-bg);font-family:var(--font-body);text-wrap:pretty;overflow-x:clip}
+a{color:var(--color-accent-700)}a:hover{color:var(--color-accent-800)}
+[data-reveal]{transition:opacity .85s cubic-bezier(.2,.7,.2,1),transform .85s cubic-bezier(.2,.7,.2,1)}
+[data-ready] [data-reveal=""]{opacity:0;transform:translateY(24px)}
+[data-motion="calm"] [data-anim]{animation:none!important}
+[data-motion="calm"] [data-par]{translate:none!important}
+@keyframes ys-breathe{0%,100%{opacity:.72;transform:scale(1)}50%{opacity:1;transform:scale(1.06)}}
+@keyframes ys-rise{0%{transform:translateY(18px)}100%{transform:translateY(-22px)}}
+@keyframes ys-sway{0%,100%{transform:translateX(0)}50%{transform:translateX(-14px)}}
+@keyframes ys-slide{from{transform:translateX(46px);opacity:0}to{transform:translateX(0);opacity:1}}
+@keyframes ys-fade{from{opacity:0}to{opacity:1}}
+@keyframes ys-up{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@keyframes ys-pulse{0%,100%{opacity:.3}50%{opacity:1}}
+@keyframes ys-spin{to{transform:rotate(360deg)}}
+[data-pick]{display:flex;gap:10px;align-items:flex-start;cursor:pointer;padding:13px 15px;border-radius:22px;border:1.5px solid var(--color-divider);background:var(--color-bg);transition:border-color .3s,background .3s,transform .3s,box-shadow .3s}
+[data-pick]:hover{border-color:var(--color-accent-400);transform:translateY(-2px)}
+[data-pick]:has(input:checked){border-color:var(--color-accent);background:var(--color-accent-100);box-shadow:var(--shadow-sm)}
+[data-pick] input{position:absolute;opacity:0;width:0;height:0}
+[data-pick]:has(input:focus-visible){outline:2px solid var(--color-accent);outline-offset:2px}
+[data-tile]{transition:transform .5s cubic-bezier(.2,.7,.2,1),box-shadow .5s cubic-bezier(.2,.7,.2,1)}
+[data-tile]:hover{transform:translateY(-9px);box-shadow:var(--shadow-lg)}
+input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:7px;border-radius:999px;background:var(--color-accent-200);border:0}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:24px;height:24px;border-radius:50%;background:var(--color-accent);border:3px solid var(--color-bg);box-shadow:var(--shadow-md);cursor:grab}
+input[type=range]::-moz-range-thumb{width:22px;height:22px;border:3px solid var(--color-bg);border-radius:50%;background:var(--color-accent);cursor:grab}
+[data-navlinks] a:hover{color:var(--color-accent-300)}
+@media (max-width:1080px){
+ [data-grid="p4"]{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+ [data-grid="rfq"]{grid-template-columns:minmax(0,1fr)!important}
+ [data-grid="yield"]{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+ [data-navlinks]{display:none!important}
+ [data-drawer]{width:min(452px,88vw)!important}
+}
+@media (max-width:720px){
+ [data-grid="p4"]{grid-template-columns:minmax(0,1fr)!important}
+ [data-grid="strip"]{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+ [data-grid="foot"]{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+ [data-grid="split"]{grid-template-columns:minmax(0,1fr)!important}
+ [data-yieldstagger]{transform:none!important}
+ [data-drawer]{width:100%!important;border-radius:34px 34px 0 0!important;top:auto!important;height:82%!important}
+}
+</style>
+</helmet>
+
+<div style="position:fixed;top:0;left:0;right:0;z-index:60;padding:14px clamp(14px,3vw,26px) 0">
+<header style="display:flex;align-items:center;gap:clamp(14px,2vw,24px);max-width:1400px;margin:0 auto;padding:11px 14px 11px 18px;border-radius:999px;background:color-mix(in srgb,var(--color-accent-2-900) 62%,transparent);backdrop-filter:blur(18px) saturate(1.3);-webkit-backdrop-filter:blur(18px) saturate(1.3);border:1px solid color-mix(in srgb,var(--color-neutral-100) 16%,transparent);box-shadow:var(--shadow-md)">
+<a href="#top" style="display:flex;align-items:center;gap:11px;margin-right:auto;text-decoration:none;color:var(--color-neutral-100)">
+<span style="display:grid;place-items:center;width:36px;height:36px;border-radius:50%;background:var(--color-accent);flex:none">
+<span style="width:16px;height:16px;background:var(--color-accent-2-900);border-radius:15px 2px 15px 2px;transform:rotate(-14deg)"></span>
+</span>
+<span style="font-family:var(--font-heading);font-size:clamp(15px,1.4vw,19px);letter-spacing:-.01em;white-space:nowrap">Yashika Industries</span>
+</a>
+<nav data-navlinks style="display:flex;gap:clamp(14px,1.6vw,22px);font-size:13.5px;color:color-mix(in srgb,var(--color-neutral-100) 82%,transparent)">
+<a href="#portfolio" style="color:inherit;text-decoration:none">Portfolio</a>
+<a href="#quality" style="color:inherit;text-decoration:none">Quality &amp; scale</a>
+<a href="#dock" style="color:inherit;text-decoration:none">Live dock</a>
+<a href="#sustainability" style="color:inherit;text-decoration:none">Sustainability</a>
+<a href="#procurement" style="color:inherit;text-decoration:none">Procurement</a>
+<a href="#contact" style="color:inherit;text-decoration:none">Contact</a>
+</nav>
+<a href="#procurement" style="display:inline-flex;align-items:center;gap:7px;font-family:var(--font-heading);font-size:13.5px;padding:10px 18px;border-radius:999px;text-decoration:none;white-space:nowrap;color:var(--color-accent-200);border:1px solid var(--color-accent-400);box-shadow:inset 0 0 22px color-mix(in srgb,var(--color-accent-500) 18%,transparent)">Request bulk quote</a>
+</header>
+</div>
+
+<section id="top" data-hero style="position:relative;min-height:min(96vh,860px);overflow:hidden;background:var(--color-accent-2-900);color:var(--color-neutral-100);display:flex;flex-direction:column">
+<div data-anim style="position:absolute;right:-140px;top:-180px;width:900px;height:760px;pointer-events:none;background:radial-gradient(48% 48% at 60% 40%,color-mix(in srgb,var(--color-accent-600) 55%,transparent),transparent 72%);animation:ys-breathe 16s ease-in-out infinite"></div>
+<div data-par="0.05" data-anim style="position:absolute;right:clamp(-60px,10vw,220px);top:180px;width:clamp(180px,24vw,300px);aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 50% 40%,var(--color-accent-200),var(--color-accent-500) 66%,var(--color-accent-600));box-shadow:0 0 130px 46px color-mix(in srgb,var(--color-accent-500) 30%,transparent);animation:ys-rise 20s ease-in-out infinite alternate"></div>
+<div data-par="0.03" style="position:absolute;left:-6%;right:-6%;bottom:-70px;height:300px;border-radius:50%;background:var(--color-accent-2-700);opacity:.72"></div>
+<div data-par="0.05" data-anim style="position:absolute;left:-9%;right:-9%;bottom:-120px;height:310px;border-radius:50%;background:var(--color-accent-2-800);animation:ys-sway 26s ease-in-out infinite"></div>
+<div data-par="0.08" style="position:absolute;left:-12%;right:-12%;bottom:-170px;height:330px;border-radius:50%;background:color-mix(in srgb,var(--color-accent-2-900) 72%,#12140c)"></div>
+<div style="position:absolute;left:0;right:0;bottom:0;height:190px;pointer-events:none;background-image:repeating-linear-gradient(92deg,color-mix(in srgb,var(--color-accent-2-400) 22%,transparent) 0 1px,transparent 1px 26px);mask-image:linear-gradient(to top,#000,transparent);-webkit-mask-image:linear-gradient(to top,#000,transparent)"></div>
+<div style="position:absolute;inset:0;pointer-events:none;opacity:.1;background-image:repeating-linear-gradient(118deg,rgba(255,255,255,.55) 0 1px,transparent 1px 4px)"></div>
+
+<div style="position:relative;z-index:2;max-width:1400px;width:100%;margin:0 auto;padding:clamp(150px,17vh,210px) clamp(22px,4vw,52px) clamp(150px,16vh,180px)">
+<span data-reveal="" style="display:inline-flex;align-items:center;gap:9px;font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--color-accent-300);margin-bottom:26px">
+<span data-anim style="width:7px;height:7px;border-radius:50%;background:var(--color-accent-400);animation:ys-pulse 2.6s ease-in-out infinite"></span>A family enterprise · Raipur, Chhattisgarh
+</span>
+<h1 data-reveal="" style="font-family:var(--font-heading);font-size:clamp(40px,6.4vw,82px);line-height:1.04;letter-spacing:-.028em;margin:0 0 24px;max-width:16ch;transition-delay:.09s">
+<span style="display:block;margin-left:-.028em">Grown in the paddy belt.</span>
+<span style="display:block;margin-left:-.028em;color:var(--color-accent-300)">Loaded for India.</span>
+</h1>
+<p data-reveal="" style="font-size:clamp(15.5px,1.4vw,18px);line-height:1.68;max-width:54ch;margin:0 0 34px;color:color-mix(in srgb,var(--color-neutral-100) 78%,transparent);transition-delay:.18s">Table eggs, rice husk, para katti and bulk agri commodities — graded, baled and dispatched by the family that grows them. One yard, one account manager, loads that leave when we say they will.</p>
+<div data-reveal="" style="display:flex;gap:14px;flex-wrap:wrap;transition-delay:.26s">
+<a class="btn btn-primary" href="#portfolio" style="padding:14px 28px;font-size:15px">Explore the portfolio</a>
+<a class="btn" href="#procurement" style="padding:14px 26px;font-size:15px;color:var(--color-neutral-100);border-color:color-mix(in srgb,var(--color-neutral-100) 34%,transparent)">Request a bulk quote</a>
+</div>
+</div>
+
+<div data-grid="strip" style="position:relative;z-index:3;margin-top:auto;display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:color-mix(in srgb,var(--color-neutral-100) 12%,transparent);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-top:1px solid color-mix(in srgb,var(--color-neutral-100) 14%,transparent)">
+<div style="display:flex;align-items:center;gap:11px;padding:22px clamp(16px,2vw,26px);background:color-mix(in srgb,var(--color-accent-2-900) 52%,transparent)"><span style="width:9px;height:9px;border-radius:50%;background:var(--color-accent-2-400);flex:none"></span><span style="font-size:12.5px;font-weight:600;letter-spacing:.05em;text-transform:uppercase;color:color-mix(in srgb,var(--color-neutral-100) 86%,transparent)">Own grading floor</span></div>
+<div style="display:flex;align-items:center;gap:11px;padding:22px clamp(16px,2vw,26px);background:color-mix(in srgb,var(--color-accent-2-900) 52%,transparent)"><span style="width:9px;height:9px;border-radius:50%;background:var(--color-accent-2-400);flex:none"></span><span style="font-size:12.5px;font-weight:600;letter-spacing:.05em;text-transform:uppercase;color:color-mix(in srgb,var(--color-neutral-100) 86%,transparent)">Covered truck &amp; rake dispatch</span></div>
+<div style="display:flex;align-items:center;gap:11px;padding:22px clamp(16px,2vw,26px);background:color-mix(in srgb,var(--color-accent-2-900) 52%,transparent)"><span style="width:9px;height:9px;border-radius:50%;background:var(--color-accent-2-400);flex:none"></span><span style="font-size:12.5px;font-weight:600;letter-spacing:.05em;text-transform:uppercase;color:color-mix(in srgb,var(--color-neutral-100) 86%,transparent)">Rice-belt sourcing radius</span></div>
+<div style="display:flex;align-items:center;gap:11px;padding:22px clamp(16px,2vw,26px);background:color-mix(in srgb,var(--color-accent-2-900) 52%,transparent)"><span style="width:9px;height:9px;border-radius:50%;background:var(--color-accent-2-400);flex:none"></span><span style="font-size:12.5px;font-weight:600;letter-spacing:.05em;text-transform:uppercase;color:color-mix(in srgb,var(--color-neutral-100) 86%,transparent)">Tender documents ready</span></div>
+</div>
+</section>
+
+<section id="portfolio" style="position:relative;max-width:1400px;margin:0 auto;padding:clamp(56px,8vw,96px) clamp(22px,4vw,52px)">
+<div data-grid="split" style="display:grid;grid-template-columns:minmax(0,1fr) minmax(0,380px);gap:clamp(24px,4vw,52px);align-items:end;margin-bottom:clamp(28px,4vw,42px)">
+<div>
+<span data-reveal="" style="display:block;font-size:13px;font-weight:600;letter-spacing:.07em;text-transform:uppercase;color:var(--color-accent-700);margin-bottom:14px">The portfolio</span>
+<h2 data-reveal="" style="font-family:var(--font-heading);font-size:clamp(32px,4.2vw,50px);line-height:1.08;letter-spacing:-.026em;margin:0;transition-delay:.08s">What leaves our yard</h2>
+</div>
+<p data-reveal="" style="margin:0;font-size:14.5px;line-height:1.65;color:color-mix(in srgb,var(--color-text) 72%,transparent);transition-delay:.16s">Four divisions, one dispatch discipline. Open any spec sheet — every line is confirmed against your tender or purchase specification before a truck is loaded. Rates and minimum loads read live from our rate card.</p>
+</div>
+
+<div data-grid="p4" style="display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px">
+<article data-tile data-reveal="" onClick="{{ openEggs }}" style="display:flex;flex-direction:column;gap:13px;background:var(--color-surface);border-radius:34px;padding:14px 14px 20px;box-shadow:var(--shadow-sm);cursor:pointer">
+<figure class="washed" style="margin:0;border-radius:24px;overflow:hidden"><image-slot id="ys-p-eggs" shape="rect" style="width:100%;height:170px" placeholder="Egg grading floor / trays"></image-slot></figure>
+<div style="padding:0 6px;display:flex;flex-direction:column;gap:9px;flex:1">
+<span style="font-size:10.5px;letter-spacing:.11em;text-transform:uppercase;color:var(--color-accent-700);font-weight:600">Poultry division</span>
+<h3 style="font-family:var(--font-heading);font-size:21px;line-height:1.15;margin:0">Table eggs</h3>
+<p style="margin:0;font-size:13px;line-height:1.6;color:color-mix(in srgb,var(--color-text) 78%,transparent);flex:1">Graded, trayed and on the road the same day — shell-strength checked, sized for distributors and bulk kitchens.</p>
+<div style="display:flex;flex-wrap:wrap;gap:6px"><span class="tag tag-accent">Farm fresh</span><span class="tag tag-neutral">Bulk packing</span></div>
+<span style="display:inline-flex;align-items:center;gap:6px;font-family:var(--font-heading);font-size:13px;color:var(--color-accent-700);margin-top:4px">Spec sheet →</span>
+</div>
+</article>
+<article data-tile data-reveal="" onClick="{{ openHusk }}" style="display:flex;flex-direction:column;gap:13px;background:var(--color-surface);border-radius:34px;padding:14px 14px 20px;box-shadow:var(--shadow-sm);cursor:pointer;transition-delay:.08s">
+<figure class="washed" style="margin:0;border-radius:24px;overflow:hidden"><image-slot id="ys-p-husk" shape="rect" style="width:100%;height:170px" placeholder="Rice husk mound / screens"></image-slot></figure>
+<div style="padding:0 6px;display:flex;flex-direction:column;gap:9px;flex:1">
+<span style="font-size:10.5px;letter-spacing:.11em;text-transform:uppercase;color:var(--color-accent-700);font-weight:600">Biomass</span>
+<h3 style="font-family:var(--font-heading);font-size:21px;line-height:1.15;margin:0">Rice husk</h3>
+<p style="margin:0;font-size:13px;line-height:1.6;color:color-mix(in srgb,var(--color-text) 78%,transparent);flex:1">Screened husk for boiler houses, poultry bedding and briquetting — dry, low-dust, weighbridge slip with every load.</p>
+<div style="display:flex;flex-wrap:wrap;gap:6px"><span class="tag tag-accent-2">Boiler fuel</span><span class="tag tag-neutral">Bedding</span></div>
+<span style="display:inline-flex;align-items:center;gap:6px;font-family:var(--font-heading);font-size:13px;color:var(--color-accent-700);margin-top:4px">Spec sheet →</span>
+</div>
+</article>
+<article data-tile data-reveal="" onClick="{{ openPara }}" style="display:flex;flex-direction:column;gap:13px;background:var(--color-surface);border-radius:34px;padding:14px 14px 20px;box-shadow:var(--shadow-sm);cursor:pointer;transition-delay:.16s">
+<figure class="washed" style="margin:0;border-radius:24px;overflow:hidden"><image-slot id="ys-p-para" shape="rect" style="width:100%;height:170px" placeholder="Baled paddy straw stack"></image-slot></figure>
+<div style="padding:0 6px;display:flex;flex-direction:column;gap:9px;flex:1">
+<span style="font-size:10.5px;letter-spacing:.11em;text-transform:uppercase;color:var(--color-accent-700);font-weight:600">Fodder &amp; fibre</span>
+<h3 style="font-family:var(--font-heading);font-size:21px;line-height:1.15;margin:0">Para katti</h3>
+<p style="margin:0;font-size:13px;line-height:1.6;color:color-mix(in srgb,var(--color-text) 78%,transparent);flex:1">Paddy straw baled dense enough to travel — dairy fodder grade and mill-grade fibre for paper and board.</p>
+<div style="display:flex;flex-wrap:wrap;gap:6px"><span class="tag tag-accent-2">Baled</span><span class="tag tag-neutral">Mill grade</span></div>
+<span style="display:inline-flex;align-items:center;gap:6px;font-family:var(--font-heading);font-size:13px;color:var(--color-accent-700);margin-top:4px">Spec sheet →</span>
+</div>
+</article>
+<article data-tile data-reveal="" onClick="{{ openAgri }}" style="display:flex;flex-direction:column;gap:13px;background:var(--color-surface);border-radius:34px;padding:14px 14px 20px;box-shadow:var(--shadow-sm);cursor:pointer;transition-delay:.24s">
+<figure class="washed" style="margin:0;border-radius:24px;overflow:hidden"><image-slot id="ys-p-agri" shape="rect" style="width:100%;height:170px" placeholder="Grain sacks / weighbridge"></image-slot></figure>
+<div style="padding:0 6px;display:flex;flex-direction:column;gap:9px;flex:1">
+<span style="font-size:10.5px;letter-spacing:.11em;text-transform:uppercase;color:var(--color-accent-700);font-weight:600">Trading desk</span>
+<h3 style="font-family:var(--font-heading);font-size:21px;line-height:1.15;margin:0">Agri commodities</h3>
+<p style="margin:0;font-size:13px;line-height:1.6;color:color-mix(in srgb,var(--color-text) 78%,transparent);flex:1">A sourcing desk for the whole rice belt — paddy, rice, maize, pulses and oilseeds, sampled before you commit.</p>
+<div style="display:flex;flex-wrap:wrap;gap:6px"><span class="tag tag-accent">Contract sourcing</span><span class="tag tag-neutral">Sampled</span></div>
+<span style="display:inline-flex;align-items:center;gap:6px;font-family:var(--font-heading);font-size:13px;color:var(--color-accent-700);margin-top:4px">Spec sheet →</span>
+</div>
+</article>
+</div>
+</section>
+
+<section id="quality" style="max-width:1400px;margin:0 auto;padding:clamp(20px,3vw,36px) clamp(22px,4vw,52px) clamp(56px,8vw,90px)">
+<div data-grid="split" style="display:grid;grid-template-columns:minmax(0,520px) minmax(0,1fr);gap:clamp(28px,5vw,64px);align-items:start">
+<div>
+<span data-reveal="" style="display:block;font-size:13px;font-weight:600;letter-spacing:.07em;text-transform:uppercase;color:var(--color-accent-700);margin-bottom:18px">Quality &amp; scale</span>
+<h2 data-reveal="" style="font-family:var(--font-heading);font-size:clamp(30px,3.6vw,44px);line-height:1.08;letter-spacing:-.026em;margin:0 0 22px;transition-delay:.08s">Four yields. One loading dock.</h2>
+<p data-reveal="" style="font-size:16px;line-height:1.7;margin:0 0 26px;color:color-mix(in srgb,var(--color-text) 80%,transparent);transition-delay:.14s">Eggs from our own sheds. Husk off our own screens. Para katti baled in our own yard. And a sourcing desk for everything else the rice belt grows — handled by people whose name is on the gate.</p>
+<div data-reveal="" style="display:grid;gap:13px;margin-bottom:26px;transition-delay:.2s">
+<span style="display:flex;gap:12px;font-size:14.5px;line-height:1.6"><span style="width:9px;height:9px;border-radius:50%;background:var(--color-accent);flex:none;margin-top:7px"></span>Grading, moisture and weight recorded at loading — not copied from last week's slip</span>
+<span style="display:flex;gap:12px;font-size:14.5px;line-height:1.6"><span style="width:9px;height:9px;border-radius:50%;background:var(--color-accent);flex:none;margin-top:7px"></span>Pre-dispatch samples couriered wherever the grade decides the deal</span>
+<span style="display:flex;gap:12px;font-size:14.5px;line-height:1.6"><span style="width:9px;height:9px;border-radius:50%;background:var(--color-accent);flex:none;margin-top:7px"></span>Weighbridge, lab report and e-way papers issued with the load</span>
+</div>
+<div data-reveal="" style="display:flex;flex-wrap:wrap;gap:9px;transition-delay:.26s">
+<span class="tag tag-accent-2">Feed mills</span><span class="tag tag-accent-2">Boiler houses</span><span class="tag tag-accent-2">Paper mills</span><span class="tag tag-accent-2">Dairy fodder</span><span class="tag tag-outline">Institutional tenders</span>
+</div>
+</div>
+<div data-grid="yield" style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px">
+<div data-reveal="" style="position:relative">
+<figure class="washed" style="margin:0;border-radius:38px;overflow:hidden;box-shadow:var(--shadow-md)"><image-slot id="ys-q-eggs" shape="rect" style="width:100%;height:240px" placeholder="Egg trays"></image-slot></figure>
+<span class="tag tag-neutral" style="position:absolute;left:14px;bottom:-11px;box-shadow:var(--shadow-sm);background:var(--color-bg)">Table eggs</span>
+</div>
+<div data-reveal="" data-yieldstagger style="position:relative;transform:translateY(30px);transition-delay:.1s">
+<figure class="washed" style="margin:0;border-radius:38px;overflow:hidden;box-shadow:var(--shadow-md)"><image-slot id="ys-q-husk" shape="rect" style="width:100%;height:240px" placeholder="Rice husk"></image-slot></figure>
+<span class="tag tag-neutral" style="position:absolute;left:14px;bottom:-11px;box-shadow:var(--shadow-sm);background:var(--color-bg)">Rice husk</span>
+</div>
+<div data-reveal="" style="position:relative;transition-delay:.2s">
+<figure class="washed" style="margin:0;border-radius:38px;overflow:hidden;box-shadow:var(--shadow-md)"><image-slot id="ys-q-para" shape="rect" style="width:100%;height:240px" placeholder="Straw bales"></image-slot></figure>
+<span class="tag tag-neutral" style="position:absolute;left:14px;bottom:-11px;box-shadow:var(--shadow-sm);background:var(--color-bg)">Para katti</span>
+</div>
+<div data-reveal="" data-yieldstagger style="position:relative;transform:translateY(30px);transition-delay:.3s">
+<figure class="washed" style="margin:0;border-radius:38px;overflow:hidden;box-shadow:var(--shadow-md)"><image-slot id="ys-q-agri" shape="rect" style="width:100%;height:240px" placeholder="Grain sacks"></image-slot></figure>
+<span class="tag tag-neutral" style="position:absolute;left:14px;bottom:-11px;box-shadow:var(--shadow-sm);background:var(--color-bg)">Commodities</span>
+</div>
+</div>
+</div>
+</section>
+
+<section id="dock" style="background:var(--color-surface);padding:clamp(48px,7vw,84px) 0">
+<div style="max-width:1400px;margin:0 auto;padding:0 clamp(22px,4vw,52px)">
+<div data-grid="split" style="display:grid;grid-template-columns:minmax(0,1fr) minmax(0,420px);gap:clamp(28px,5vw,64px);align-items:start">
+<div>
+<span data-reveal="" style="display:inline-flex;align-items:center;gap:9px;font-size:13px;font-weight:600;letter-spacing:.07em;text-transform:uppercase;color:var(--color-accent-700);margin-bottom:16px"><span data-anim style="width:8px;height:8px;border-radius:50%;background:var(--color-accent);animation:ys-pulse 2.4s ease-in-out infinite"></span>{{ syncBadge }}</span>
+<h2 data-reveal="" style="font-family:var(--font-heading);font-size:clamp(30px,3.6vw,44px);line-height:1.08;letter-spacing:-.026em;margin:0 0 18px;transition-delay:.08s">On the dock this week</h2>
+<p data-reveal="" style="font-size:15.5px;line-height:1.7;margin:0 0 26px;max-width:48ch;color:color-mix(in srgb,var(--color-text) 78%,transparent);transition-delay:.14s">{{ syncNote }}</p>
+<table class="table" data-reveal="" style="transition-delay:.2s">
+<thead><tr><th>Load</th><th>Destination</th><th>Status</th></tr></thead>
+<tbody>
+<sc-for list="{{ dispatchRows }}" as="d" hint-placeholder-count="4">
+<tr><td style="font-weight:600">{{ d.load }}</td><td>{{ d.dest }}</td><td><span class="tag tag-accent-2">{{ d.status }}</span></td></tr>
+</sc-for>
+</tbody>
+</table>
+</div>
+<div data-reveal="" style="background:var(--color-bg);border-radius:44px;padding:clamp(22px,3vw,32px);box-shadow:var(--shadow-sm);transition-delay:.24s">
+<h3 style="font-family:var(--font-heading);font-size:22px;line-height:1.15;margin:0 0 6px">Live rate card</h3>
+<p style="margin:0 0 20px;font-size:13px;line-height:1.6;color:color-mix(in srgb,var(--color-text) 68%,transparent)">Read straight from the rate-card sheet. Change a cell there and this table follows within {{ syncSeconds }} seconds.</p>
+<table class="table">
+<tbody>
+<sc-for list="{{ rateRows }}" as="r" hint-placeholder-count="4">
+<tr><th style="width:46%;text-transform:none;letter-spacing:0;font-size:12.5px;font-weight:600;color:color-mix(in srgb,var(--color-text) 62%,transparent)">{{ r.label }}</th><td style="font-size:13.5px">{{ r.band }}</td></tr>
+</sc-for>
+</tbody>
+</table>
+<p style="margin:18px 0 0;font-size:11.5px;line-height:1.6;color:color-mix(in srgb,var(--color-text) 55%,transparent)">{{ sourceNote }}</p>
+</div>
+</div>
+</div>
+</section>
+
+<section id="sustainability" style="max-width:1400px;margin:0 auto;padding:clamp(56px,8vw,90px) clamp(22px,4vw,52px)">
+<div style="background:var(--color-accent-2-100);border-radius:clamp(34px,5vw,56px);padding:clamp(30px,5vw,62px)">
+<div data-grid="split" style="display:grid;grid-template-columns:minmax(0,1fr) minmax(0,420px);gap:clamp(28px,5vw,64px);align-items:center">
+<div>
+<span data-reveal="" style="display:block;font-size:13px;font-weight:600;letter-spacing:.07em;text-transform:uppercase;color:var(--color-accent-2-800);margin-bottom:16px">Sustainability</span>
+<h2 data-reveal="" style="font-family:var(--font-heading);font-size:clamp(28px,3.4vw,42px);line-height:1.1;letter-spacing:-.026em;margin:0 0 20px;color:var(--color-accent-2-900);transition-delay:.08s">Nothing here is waste. It is the next product.</h2>
+<p data-reveal="" style="font-size:15.5px;line-height:1.7;margin:0;max-width:52ch;color:var(--color-accent-2-900);opacity:.86;transition-delay:.14s">Husk that used to burn in the open now fires boilers. Straw that used to be stubble now feeds cattle and paper mills. Manure from the sheds goes back to the fields it came from. Circularity is not a claim we bought — it is simply how a family yard has always worked, at a scale that now matters to somebody's balance sheet.</p>
+</div>
+<figure class="washed" data-reveal="" style="margin:0;border-radius:clamp(28px,4vw,48px);overflow:hidden;transition-delay:.2s"><image-slot id="ys-sus" shape="rect" style="width:100%;height:clamp(220px,26vw,300px)" placeholder="Fields at dusk / stubble being baled"></image-slot></figure>
+</div>
+</div>
+</section>
+
+<section id="procurement" style="max-width:1400px;margin:0 auto;padding:0 clamp(22px,4vw,52px) clamp(56px,8vw,90px)">
+<div style="max-width:660px;margin-bottom:clamp(28px,4vw,42px)">
+<span data-reveal="" style="display:block;font-size:13px;font-weight:600;letter-spacing:.07em;text-transform:uppercase;color:var(--color-accent-700);margin-bottom:14px">B2B procurement</span>
+<h2 data-reveal="" style="font-family:var(--font-heading);font-size:clamp(32px,4.2vw,50px);line-height:1.08;letter-spacing:-.026em;margin:0 0 16px;transition-delay:.08s">Build your load, see the number</h2>
+<p data-reveal="" style="margin:0;font-size:15.5px;line-height:1.68;color:color-mix(in srgb,var(--color-text) 78%,transparent);transition-delay:.14s">Three questions. The quotation moves as you answer, priced off the live rate card. Submit and it lands in the yard office sheet with a reference number — someone from the family comes back the same working day.</p>
+</div>
+
+<div data-grid="rfq" style="display:grid;grid-template-columns:minmax(0,1fr) minmax(0,440px);gap:clamp(28px,5vw,60px);align-items:start">
+<div>
+<div style="display:flex;align-items:center;gap:12px;margin-bottom:30px;flex-wrap:wrap">
+<span style="display:flex;align-items:center;gap:9px"><span style="display:grid;place-items:center;width:30px;height:30px;border-radius:50%;font-family:var(--font-heading);font-size:14px;background:{{ s1bg }};color:{{ s1fg }}">1</span><span style="font-size:13px;font-weight:600">Product</span></span>
+<span style="flex:1;min-width:16px;height:2px;border-radius:2px;background:var(--color-accent-200)"></span>
+<span style="display:flex;align-items:center;gap:9px"><span style="display:grid;place-items:center;width:30px;height:30px;border-radius:50%;font-family:var(--font-heading);font-size:14px;background:{{ s2bg }};color:{{ s2fg }}">2</span><span style="font-size:13px;font-weight:600">Volume</span></span>
+<span style="flex:1;min-width:16px;height:2px;border-radius:2px;background:var(--color-accent-200)"></span>
+<span style="display:flex;align-items:center;gap:9px"><span style="display:grid;place-items:center;width:30px;height:30px;border-radius:50%;font-family:var(--font-heading);font-size:14px;background:{{ s3bg }};color:{{ s3fg }}">3</span><span style="font-size:13px;font-weight:600">Contract</span></span>
+</div>
+
+<sc-if value="{{ isStep1 }}">
+<div data-anim style="animation:ys-fade .35s ease both">
+<h4 style="font-family:var(--font-heading);font-size:20px;margin:0 0 16px">What are you buying?</h4>
+<div data-grid="p2" style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px">
+<label data-pick style="position:relative"><input type="radio" name="ys-cat" checked="{{ pickEggs }}" onChange="{{ setEggs }}"><span><span style="display:block;font-family:var(--font-heading);font-size:16px;margin-bottom:3px">Table eggs</span><span style="display:block;font-size:12.5px;line-height:1.5;color:color-mix(in srgb,var(--color-text) 68%,transparent)">Graded, trayed, cartoned</span></span></label>
+<label data-pick style="position:relative"><input type="radio" name="ys-cat" checked="{{ pickHusk }}" onChange="{{ setHusk }}"><span><span style="display:block;font-family:var(--font-heading);font-size:16px;margin-bottom:3px">Rice husk</span><span style="display:block;font-size:12.5px;line-height:1.5;color:color-mix(in srgb,var(--color-text) 68%,transparent)">Boiler fuel, bedding</span></span></label>
+<label data-pick style="position:relative"><input type="radio" name="ys-cat" checked="{{ pickPara }}" onChange="{{ setPara }}"><span><span style="display:block;font-family:var(--font-heading);font-size:16px;margin-bottom:3px">Para katti</span><span style="display:block;font-size:12.5px;line-height:1.5;color:color-mix(in srgb,var(--color-text) 68%,transparent)">Baled paddy straw</span></span></label>
+<label data-pick style="position:relative"><input type="radio" name="ys-cat" checked="{{ pickAgri }}" onChange="{{ setAgri }}"><span><span style="display:block;font-family:var(--font-heading);font-size:16px;margin-bottom:3px">Agri commodity</span><span style="display:block;font-size:12.5px;line-height:1.5;color:color-mix(in srgb,var(--color-text) 68%,transparent)">Grains, pulses, oilseeds</span></span></label>
+</div>
+<div style="display:flex;gap:12px;margin-top:26px"><button type="button" class="btn btn-primary" onClick="{{ next }}" style="padding:13px 26px;font-size:15px">Continue →</button></div>
+</div>
+</sc-if>
+
+<sc-if value="{{ isStep2 }}">
+<div data-anim style="animation:ys-fade .35s ease both">
+<h4 style="font-family:var(--font-heading);font-size:20px;margin:0 0 6px">How much, per despatch cycle?</h4>
+<p style="margin:0 0 26px;font-size:13.5px;color:color-mix(in srgb,var(--color-text) 68%,transparent)">Drag, or take a preset. Below the minimum load we pool you into a shared truck.</p>
+<div style="display:flex;align-items:baseline;gap:10px;margin-bottom:18px;flex-wrap:wrap">
+<span style="font-family:var(--font-heading);font-size:clamp(32px,4.4vw,46px);line-height:1;letter-spacing:-.02em;color:var(--color-accent-700)">{{ volNum }}</span>
+<span style="font-size:14px;font-weight:600;color:color-mix(in srgb,var(--color-text) 70%,transparent)">{{ volUnit }}</span>
+</div>
+<input type="range" min="{{ volMin }}" max="{{ volMax }}" step="{{ volStep }}" value="{{ volValue }}" onChange="{{ setVol }}" aria-label="Volume">
+<div style="display:flex;justify-content:space-between;margin-top:8px;font-size:11.5px;color:color-mix(in srgb,var(--color-text) 55%,transparent)"><span>{{ volMinLabel }}</span><span>{{ volMaxLabel }}</span></div>
+<div style="display:flex;flex-wrap:wrap;gap:9px;margin-top:22px">
+<button type="button" class="btn btn-secondary" onClick="{{ preset1 }}" style="padding:8px 16px;font-size:13px">{{ preset1Label }}</button>
+<button type="button" class="btn btn-secondary" onClick="{{ preset2 }}" style="padding:8px 16px;font-size:13px">{{ preset2Label }}</button>
+<button type="button" class="btn btn-secondary" onClick="{{ preset3 }}" style="padding:8px 16px;font-size:13px">{{ preset3Label }}</button>
+</div>
+<div style="display:flex;gap:12px;margin-top:28px;flex-wrap:wrap"><button type="button" class="btn btn-secondary" onClick="{{ back }}" style="padding:13px 22px;font-size:15px">← Back</button><button type="button" class="btn btn-primary" onClick="{{ next }}" style="padding:13px 26px;font-size:15px">Continue →</button></div>
+</div>
+</sc-if>
+
+<sc-if value="{{ isStep3 }}">
+<div data-anim style="animation:ys-fade .35s ease both">
+<h4 style="font-family:var(--font-heading);font-size:20px;margin:0 0 16px">How often, and where to?</h4>
+<div style="display:grid;gap:12px;margin-bottom:24px">
+<label data-pick style="position:relative"><input type="radio" name="ys-freq" checked="{{ pickOnce }}" onChange="{{ setOnce }}"><span><span style="display:block;font-family:var(--font-heading);font-size:16px;margin-bottom:3px">One-time load</span><span style="display:block;font-size:12.5px;color:color-mix(in srgb,var(--color-text) 68%,transparent)">Spot rate, dispatch on advance</span></span></label>
+<label data-pick style="position:relative"><input type="radio" name="ys-freq" checked="{{ pickMonthly }}" onChange="{{ setMonthly }}"><span><span style="display:block;font-family:var(--font-heading);font-size:16px;margin-bottom:3px">Monthly contract</span><span style="display:block;font-size:12.5px;color:color-mix(in srgb,var(--color-text) 68%,transparent)">Held rate, scheduled loading slot</span></span></label>
+<label data-pick style="position:relative"><input type="radio" name="ys-freq" checked="{{ pickAnnual }}" onChange="{{ setAnnual }}"><span><span style="display:block;font-family:var(--font-heading);font-size:16px;margin-bottom:3px">Annual contract</span><span style="display:block;font-size:12.5px;color:color-mix(in srgb,var(--color-text) 68%,transparent)">Best rate, priority in season</span></span></label>
+</div>
+<div data-grid="p2" style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px">
+<div class="field"><label for="ys-dest">Delivery state</label><select class="input" id="ys-dest" onChange="{{ setDest }}"><option>Chhattisgarh</option><option>Maharashtra</option><option>Madhya Pradesh</option><option>Gujarat</option><option>Telangana</option><option>Odisha</option><option>Karnataka</option><option>Uttar Pradesh</option><option>Punjab</option><option>Tamil Nadu</option><option>West Bengal</option><option>Rajasthan</option></select></div>
+<div class="field"><label for="ys-org">Organisation</label><input class="input" id="ys-org" type="text" placeholder="Firm or mill name" onChange="{{ setOrg }}"></div>
+<div class="field"><label for="ys-name">Contact person</label><input class="input" id="ys-name" type="text" placeholder="Your name" onChange="{{ setName }}"></div>
+<div class="field"><label for="ys-ph">Phone / WhatsApp</label><input class="input" id="ys-ph" type="tel" placeholder="+91 ..." onChange="{{ setPhone }}"></div>
+<div class="field"><label for="ys-mail">Email</label><input class="input" id="ys-mail" type="email" placeholder="you@firm.in" onChange="{{ setMail }}"></div>
+<div class="field"><label for="ys-note">Notes (grade, timing, tender no.)</label><input class="input" id="ys-note" type="text" placeholder="Optional" onChange="{{ setNote }}"></div>
+</div>
+<div style="display:flex;gap:12px;margin-top:26px;flex-wrap:wrap"><button type="button" class="btn btn-secondary" onClick="{{ back }}" style="padding:13px 22px;font-size:15px">← Back</button><button type="button" class="btn btn-primary" onClick="{{ next }}" style="padding:13px 26px;font-size:15px">Review quotation →</button></div>
+</div>
+</sc-if>
+
+<sc-if value="{{ isStep4 }}">
+<div data-anim style="animation:ys-fade .35s ease both">
+<h4 style="font-family:var(--font-heading);font-size:20px;margin:0 0 10px">{{ reviewTitle }}</h4>
+<p style="margin:0 0 22px;font-size:14.5px;line-height:1.68;color:color-mix(in srgb,var(--color-text) 78%,transparent);max-width:48ch">{{ reviewNote }}</p>
+<sc-if value="{{ hasRef }}">
+<div style="background:var(--color-accent-2-100);border-radius:30px;padding:22px 24px;margin-bottom:22px">
+<span style="display:block;font-size:11.5px;font-weight:600;letter-spacing:.09em;text-transform:uppercase;color:var(--color-accent-2-800);margin-bottom:8px">Enquiry reference</span>
+<span style="display:block;font-family:var(--font-heading);font-size:28px;letter-spacing:-.01em;color:var(--color-accent-2-900)">{{ refNo }}</span>
+<span style="display:block;margin-top:8px;font-size:13px;color:var(--color-accent-2-900);opacity:.8">Written to the yard office sheet. Quote this number on the phone or on WhatsApp.</span>
+</div>
+</sc-if>
+<sc-if value="{{ showSubmitError }}">
+<div style="background:var(--color-accent-100);border-radius:30px;padding:20px 22px;margin-bottom:22px">
+<span style="display:block;font-size:11.5px;font-weight:600;letter-spacing:.09em;text-transform:uppercase;color:var(--color-accent-800);margin-bottom:8px">Not saved</span>
+<span style="display:block;font-size:13.5px;line-height:1.6;color:var(--color-accent-900)">{{ submitError }}</span>
+</div>
+</sc-if>
+<div style="background:var(--color-surface);border-radius:30px;padding:22px 24px;margin-bottom:22px">
+<span style="display:block;font-size:11.5px;font-weight:600;letter-spacing:.09em;text-transform:uppercase;color:var(--color-accent-700);margin-bottom:12px">What happens next</span>
+<div style="display:grid;gap:11px;font-size:13.5px;line-height:1.55">
+<span style="display:flex;gap:10px"><span style="width:7px;height:7px;border-radius:50%;background:var(--color-accent);flex:none;margin-top:6px"></span>Firm rate and loading slot confirmed by phone</span>
+<span style="display:flex;gap:10px"><span style="width:7px;height:7px;border-radius:50%;background:var(--color-accent);flex:none;margin-top:6px"></span>Pre-dispatch sample couriered where the grade matters</span>
+<span style="display:flex;gap:10px"><span style="width:7px;height:7px;border-radius:50%;background:var(--color-accent);flex:none;margin-top:6px"></span>Tender documents and weighbridge papers issued with the load</span>
+</div>
+</div>
+<div style="display:flex;gap:12px;flex-wrap:wrap">
+<button type="button" class="btn btn-secondary" onClick="{{ back }}" style="padding:13px 22px;font-size:15px">← Back</button>
+<button type="button" class="btn btn-secondary" onClick="{{ restart }}" style="padding:13px 22px;font-size:15px">Start again</button>
+</div>
+</div>
+</sc-if>
+</div>
+
+<aside style="background:var(--color-accent-2-100);border-radius:clamp(30px,4vw,44px);padding:clamp(24px,3vw,32px)">
+<div style="display:flex;align-items:center;gap:9px;margin-bottom:20px">
+<span data-anim style="width:8px;height:8px;border-radius:50%;background:var(--color-accent);animation:ys-pulse 2.4s ease-in-out infinite"></span>
+<span style="font-size:11.5px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--color-accent-2-800)">Indicative quotation</span>
+</div>
+<h3 style="font-family:var(--font-heading);font-size:26px;line-height:1.15;margin:0 0 20px;color:var(--color-accent-2-900)">{{ qTitle }}</h3>
+<sc-if value="{{ showPricing }}">
+<div style="padding:20px 22px;border-radius:30px;background:var(--color-bg);box-shadow:var(--shadow-sm);margin-bottom:20px">
+<span style="display:block;font-size:11.5px;font-weight:600;letter-spacing:.09em;text-transform:uppercase;color:var(--color-accent-700);margin-bottom:8px">Estimated order value</span>
+<span style="display:block;font-family:var(--font-heading);font-size:clamp(30px,3.4vw,38px);line-height:1.05;letter-spacing:-.02em;color:var(--color-text)">{{ qTotal }}</span>
+<span style="display:block;margin-top:8px;font-size:13px;color:color-mix(in srgb,var(--color-text) 68%,transparent)">{{ qPerUnit }}</span>
+</div>
+</sc-if>
+<table class="table" style="margin-bottom:22px">
+<tbody>
+<tr><th style="width:46%;text-transform:none;letter-spacing:0;font-size:12.5px;font-weight:600;color:var(--color-accent-2-800);border-bottom-color:color-mix(in srgb,var(--color-accent-2-900) 14%,transparent)">Volume</th><td style="font-size:13.5px;color:var(--color-accent-2-900);border-bottom-color:color-mix(in srgb,var(--color-accent-2-900) 10%,transparent)">{{ qVolume }}</td></tr>
+<tr><th style="text-transform:none;letter-spacing:0;font-size:12.5px;font-weight:600;color:var(--color-accent-2-800);border-bottom-color:color-mix(in srgb,var(--color-accent-2-900) 14%,transparent)">Commitment</th><td style="font-size:13.5px;color:var(--color-accent-2-900);border-bottom-color:color-mix(in srgb,var(--color-accent-2-900) 10%,transparent)">{{ qFreq }}</td></tr>
+<tr><th style="text-transform:none;letter-spacing:0;font-size:12.5px;font-weight:600;color:var(--color-accent-2-800);border-bottom-color:color-mix(in srgb,var(--color-accent-2-900) 14%,transparent)">Rate band</th><td style="font-size:13.5px;color:var(--color-accent-2-900);border-bottom-color:color-mix(in srgb,var(--color-accent-2-900) 10%,transparent)">{{ qRate }}</td></tr>
+<tr><th style="text-transform:none;letter-spacing:0;font-size:12.5px;font-weight:600;color:var(--color-accent-2-800);border-bottom-color:color-mix(in srgb,var(--color-accent-2-900) 14%,transparent)">Contract adjustment</th><td style="font-size:13.5px;color:var(--color-accent-2-900);border-bottom-color:color-mix(in srgb,var(--color-accent-2-900) 10%,transparent)">{{ qAdj }}</td></tr>
+</tbody>
+</table>
+<p style="margin:0 0 20px;font-size:12.5px;line-height:1.6;color:var(--color-accent-2-800)">{{ qFreight }}</p>
+<div style="display:grid;gap:10px">
+<button type="button" class="btn btn-primary btn-block" onClick="{{ submit }}" style="padding:14px 22px;font-size:15px;margin-top:0">{{ submitLabel }}</button>
+<a class="btn btn-secondary btn-block" href="{{ waHref }}" target="_blank" rel="noopener" style="padding:13px 22px;font-size:15px;margin-top:0;border-color:color-mix(in srgb,var(--color-accent-2-900) 22%,transparent)">Send on WhatsApp</a>
+</div>
+<p style="margin:16px 0 0;font-size:11.5px;line-height:1.6;color:color-mix(in srgb,var(--color-accent-2-900) 62%,transparent)">Indicative only — not a binding offer. {{ sourceNote }}</p>
+</aside>
+</div>
+</section>
+
+<footer id="contact" style="background:var(--color-accent-2-900);color:color-mix(in srgb,var(--color-neutral-100) 82%,transparent);padding:clamp(48px,7vw,84px) 0 30px">
+<div style="max-width:1400px;margin:0 auto;padding:0 clamp(22px,4vw,52px)">
+<div data-grid="foot" style="display:grid;grid-template-columns:minmax(0,1.4fr) repeat(3,minmax(0,1fr));gap:clamp(24px,4vw,48px);margin-bottom:clamp(32px,5vw,56px)">
+<div>
+<span style="display:flex;align-items:center;gap:11px;margin-bottom:18px">
+<span style="display:grid;place-items:center;width:38px;height:38px;border-radius:50%;background:var(--color-accent);flex:none"><span style="width:17px;height:17px;background:var(--color-accent-2-900);border-radius:16px 2px 16px 2px;transform:rotate(-14deg)"></span></span>
+<span style="font-family:var(--font-heading);font-size:20px;color:var(--color-neutral-100)">Yashika Industries</span>
+</span>
+<p style="margin:0 0 18px;font-size:14px;line-height:1.7;max-width:34ch">Agricultural production and commodity supply — eggs, husk, para katti and bulk agri products. Family-run, Raipur, Chhattisgarh.</p>
+<div style="display:flex;flex-wrap:wrap;gap:8px">
+<span class="tag tag-outline" style="border-color:color-mix(in srgb,var(--color-accent-400) 70%,transparent);color:var(--color-accent-300)">ISO — pending</span>
+<span class="tag tag-outline" style="border-color:color-mix(in srgb,var(--color-accent-400) 70%,transparent);color:var(--color-accent-300)">FSSAI — pending</span>
+<span class="tag tag-outline" style="border-color:color-mix(in srgb,var(--color-accent-400) 70%,transparent);color:var(--color-accent-300)">GSTIN — pending</span>
+</div>
+</div>
+<div>
+<h6 style="margin:0 0 14px;color:var(--color-accent-300)">Divisions</h6>
+<div style="display:grid;gap:10px;font-size:14px"><a href="#portfolio" style="color:inherit;text-decoration:none">Table eggs</a><a href="#portfolio" style="color:inherit;text-decoration:none">Rice husk &amp; biomass</a><a href="#portfolio" style="color:inherit;text-decoration:none">Para katti</a><a href="#portfolio" style="color:inherit;text-decoration:none">Agri commodities</a></div>
+</div>
+<div>
+<h6 style="margin:0 0 14px;color:var(--color-accent-300)">Buyers</h6>
+<div style="display:grid;gap:10px;font-size:14px"><a href="#procurement" style="color:inherit;text-decoration:none">Bulk RFQ</a><a href="#dock" style="color:inherit;text-decoration:none">Live rate card</a><a href="#quality" style="color:inherit;text-decoration:none">Quality &amp; documents</a><a href="#sustainability" style="color:inherit;text-decoration:none">Sustainability</a></div>
+</div>
+<div>
+<h6 style="margin:0 0 14px;color:var(--color-accent-300)">Yard office</h6>
+<div style="display:grid;gap:10px;font-size:14px">
+<span>Raipur, Chhattisgarh<br>India — 492001</span>
+<span style="color:color-mix(in srgb,var(--color-neutral-100) 58%,transparent)">Phone — to be confirmed</span>
+<span style="color:color-mix(in srgb,var(--color-neutral-100) 58%,transparent)">Email — to be confirmed</span>
+<a class="btn btn-primary" href="{{ waHref }}" target="_blank" rel="noopener" style="padding:10px 18px;justify-self:start;margin-top:4px">WhatsApp the yard</a>
+</div>
+</div>
+</div>
+<div style="display:flex;flex-wrap:wrap;gap:16px;align-items:center;padding-top:24px;border-top:1px solid color-mix(in srgb,var(--color-neutral-100) 14%,transparent);font-size:12px;color:color-mix(in srgb,var(--color-neutral-100) 58%,transparent)">
+<span style="margin-right:auto">© Yashika Industries. Rates and specifications are indicative and not an offer. Contact details and certifications are placeholders pending confirmation.</span>
+<button type="button" onClick="{{ configure }}" style="font:inherit;color:var(--color-accent-300);background:none;border:0;cursor:pointer;padding:4px 0;text-decoration:underline;text-underline-offset:3px">{{ configureLabel }}</button>
+</div>
+</div>
+</footer>
+
+<sc-if value="{{ sheet }}">
+<div onClick="{{ closeSheet }}" data-anim style="position:fixed;inset:0;z-index:80;background:color-mix(in srgb,var(--color-neutral-900) 44%,transparent);animation:ys-fade .3s ease both"></div>
+<aside data-drawer data-anim style="position:fixed;z-index:81;top:0;right:0;bottom:0;width:min(468px,92vw);background:var(--color-bg);box-shadow:var(--shadow-lg);border-radius:44px 0 0 44px;padding:clamp(24px,3vw,34px);overflow:auto;animation:ys-slide .42s cubic-bezier(.2,.7,.2,1) both">
+<div style="display:flex;align-items:flex-start;gap:14px;margin-bottom:20px">
+<div style="flex:1">
+<span style="display:block;font-size:10.5px;letter-spacing:.11em;text-transform:uppercase;color:var(--color-accent-700);font-weight:600;margin-bottom:8px">{{ sheet.kicker }} · spec sheet</span>
+<h3 style="font-family:var(--font-heading);font-size:30px;line-height:1.1;letter-spacing:-.02em;margin:0">{{ sheet.title }}</h3>
+</div>
+<button type="button" class="btn btn-secondary" onClick="{{ closeSheet }}" style="width:38px;height:38px;padding:0;flex:none;font-size:17px">×</button>
+</div>
+<p style="font-size:14px;line-height:1.65;margin:0 0 22px;color:color-mix(in srgb,var(--color-text) 78%,transparent)">{{ sheet.blurb }}</p>
+<table class="table" style="margin-bottom:22px">
+<tbody>
+<sc-for list="{{ sheet.rows }}" as="r" hint-placeholder-count="7">
+<tr><th style="width:44%;border-bottom:1px solid color-mix(in srgb,var(--color-text) 8%,transparent);text-transform:none;letter-spacing:0;font-size:12.5px;font-weight:600;color:color-mix(in srgb,var(--color-text) 62%,transparent)">{{ r.k }}</th><td style="font-size:13.5px">{{ r.v }}</td></tr>
+</sc-for>
+</tbody>
+</table>
+<div style="background:var(--color-accent-2-100);border-radius:26px;padding:18px 20px;margin-bottom:20px">
+<span style="display:block;font-size:11.5px;font-weight:600;letter-spacing:.09em;text-transform:uppercase;color:var(--color-accent-2-800);margin-bottom:8px">Dispatch</span>
+<p style="margin:0;font-size:13.5px;line-height:1.6;color:var(--color-accent-2-900)">{{ sheet.dispatch }}</p>
+</div>
+<div style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px">
+<span class="tag tag-outline">Weighbridge slip</span><span class="tag tag-outline">Pre-dispatch sample</span><span class="tag tag-neutral">Certification pending</span>
+</div>
+<a class="btn btn-primary btn-block" href="#procurement" onClick="{{ sheet.toQuote }}" style="padding:14px 22px;font-size:15px">Add to my quote →</a>
+<p style="margin:14px 0 0;font-size:11.5px;line-height:1.6;color:color-mix(in srgb,var(--color-text) 55%,transparent)">Indicative specifications. Confirmed against your purchase spec or tender document before dispatch.</p>
+</aside>
+</sc-if>
+
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{&quot;sheetsEndpoint&quot;:{&quot;editor&quot;:&quot;text&quot;,&quot;default&quot;:&quot;&quot;,&quot;tsType&quot;:&quot;string&quot;,&quot;section&quot;:&quot;Data source&quot;},&quot;syncSeconds&quot;:{&quot;editor&quot;:&quot;int&quot;,&quot;default&quot;:15,&quot;min&quot;:5,&quot;max&quot;:120,&quot;unit&quot;:&quot;s&quot;,&quot;tsType&quot;:&quot;number&quot;,&quot;section&quot;:&quot;Data source&quot;},&quot;motion&quot;:{&quot;editor&quot;:&quot;enum&quot;,&quot;options&quot;:[&quot;cinematic&quot;,&quot;calm&quot;],&quot;default&quot;:&quot;cinematic&quot;,&quot;tsType&quot;:&quot;'cinematic' | 'calm'&quot;,&quot;section&quot;:&quot;Behaviour&quot;},&quot;showIndicativePricing&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:true,&quot;tsType&quot;:&quot;boolean&quot;,&quot;section&quot;:&quot;Behaviour&quot;},&quot;defaultCategory&quot;:{&quot;editor&quot;:&quot;enum&quot;,&quot;options&quot;:[&quot;eggs&quot;,&quot;husk&quot;,&quot;para&quot;,&quot;agri&quot;],&quot;default&quot;:&quot;eggs&quot;,&quot;tsType&quot;:&quot;'eggs' | 'husk' | 'para' | 'agri'&quot;,&quot;section&quot;:&quot;Behaviour&quot;}}">
+class Component extends DCLogic {
+  state = {
+    sheet: null, step: 1, cat: null, vol: null, freq: 'monthly', dest: 'Chhattisgarh',
+    org: '', name: '', phone: '', mail: '', note: '',
+    rateCard: null, dispatch: null, sync: 'connecting', syncedAt: null,
+    sending: false, ref: null, submitError: null, endpoint: null
+  };
+
+  CATS = {
+    eggs: { label: 'Table eggs', kicker: 'Poultry division', unit: 'eggs / month', min: 50000, max: 2000000, step: 25000, def: 400000, lo: 5.4, hi: 6.2, per: 'per egg', kind: 'eggs', minLoad: '1 lakh eggs', lead: '2–4 working days',
+      blurb: 'Graded on our own floor, trayed the day they are collected and moved in cushioned crates. Sizes held separately so a distributor gets one grade per load, not a mixture.',
+      rows: [['Grades', 'Small · Medium · Large · Jumbo'], ['Packing', '30-egg trays; 210 and 360-egg cartons'], ['Holding', 'Climate-held store, dispatched within 24 h of collection'], ['Shell check', 'Sampled per batch for shell strength and cleanliness'], ['Transport', 'Cushioned crates, covered truck']],
+      dispatch: 'Loaded early morning so the truck clears the city before heat. Trays counted twice — at the shed and at the gate.' },
+    husk: { label: 'Rice husk', kicker: 'Biomass', unit: 'tonnes / month', min: 20, max: 2000, step: 20, def: 400, lo: 3200, hi: 4100, per: 'per tonne', kind: 't', minLoad: '20 tonnes', lead: '3–6 working days',
+      blurb: 'Screened husk off our own mills — dry, low in dust and consistent enough for a boiler house to plan a burn rate around. Also supplied as poultry bedding and briquetting feedstock.',
+      rows: [['Form', 'Loose screened husk, or briquetted on request'], ['Moisture', '≤ 10%'], ['Ash content', '17–20%'], ['Calorific value', '3,100–3,400 kcal/kg (indicative)'], ['Uses', 'Boiler fuel · poultry bedding · briquetting'], ['Transport', 'Tarpaulin-covered, weighbridge slip per load']],
+      dispatch: 'Every load leaves with a weighbridge slip and a moisture reading taken at loading, not at the mill the week before.' },
+    para: { label: 'Para katti', kicker: 'Fodder & fibre', unit: 'tonnes / month', min: 10, max: 1200, step: 10, def: 250, lo: 4800, hi: 6400, per: 'per tonne', kind: 't', minLoad: '10 tonnes', lead: '4–7 working days',
+      blurb: 'Paddy straw baled dense enough to travel without falling apart — dairy fodder grade for cattle feeders, mill-grade fibre for paper and board, and clean biomass for green energy plants.',
+      rows: [['Form', 'High-density rectangular bales'], ['Bale weight', '18–22 kg'], ['Bale size', '90 × 45 × 35 cm (approx.)'], ['Moisture', '≤ 14%'], ['Grades', 'Dairy fodder · mill-grade fibre'], ['Transport', 'Sheeted flatbed; stacked and strapped']],
+      dispatch: 'Baled at harvest and stored under cover, so the straw you get in April is the straw we cut, not what the rain left.' },
+    agri: { label: 'Agri commodities', kicker: 'Trading desk', unit: 'tonnes / month', min: 5, max: 500, step: 5, def: 120, lo: 22000, hi: 31000, per: 'per tonne', kind: 't', minLoad: '5 tonnes', lead: '5–10 working days',
+      blurb: 'A sourcing desk for the whole rice belt. You tell us the crop, the grade and the window; we buy against it through the mandi and directly from producer groups, and you approve a sample before anything moves.',
+      rows: [['Crops', 'Paddy · sortex rice · maize · gram · tur · oilseeds'], ['Sourcing', 'Mandi purchase and direct producer-group procurement'], ['Sampling', 'Pre-dispatch sample, buyer approval before loading'], ['Documents', 'Weighbridge, lab report, e-way bill'], ['Transport', 'Bagged or bulk, buyer\u2019s choice']],
+      dispatch: 'Nothing is bought until you approve the sample, so the desk never pushes a lot you did not ask for.' }
+  };
+
+  FREQS = { once: { label: 'One-time load', adj: 0 }, monthly: { label: 'Monthly contract', adj: -0.04 }, annual: { label: 'Annual contract', adj: -0.09 } };
+
+  DEMO_DISPATCH = [
+    { load: 'Table eggs · 4 lakh', dest: 'Nagpur distributor', status: 'Loading' },
+    { load: 'Rice husk · 120 t', dest: 'Boiler house, Bhilai', status: 'In transit' },
+    { load: 'Para katti · 60 t', dest: 'Dairy, Ahmedabad', status: 'Scheduled' },
+    { load: 'Sortex rice · 40 t', dest: 'Institutional tender, Odisha', status: 'Sampling' }
+  ];
+
+  resolveEndpoint() {
+    if (this.props.sheetsEndpoint) return String(this.props.sheetsEndpoint).trim();
+    try {
+      const q = new URLSearchParams(location.search).get('api');
+      if (q) return q;
+      const ls = localStorage.getItem('ys_endpoint');
+      if (ls) return ls;
+    } catch (e) {}
+    if (typeof window !== 'undefined' && window.YASHIKA_ENDPOINT) return String(window.YASHIKA_ENDPOINT);
+    return '';
+  }
+
+  jsonp(params, timeout) {
+    const base = this.state.endpoint || this.resolveEndpoint();
+    return new Promise((resolve, reject) => {
+      if (!base) { reject(new Error('no endpoint')); return; }
+      const cb = 'ysCb' + Math.random().toString(36).slice(2);
+      const url = base + (base.indexOf('?') === -1 ? '?' : '&') + 'callback=' + cb + '&' +
+        Object.keys(params).map((k) => encodeURIComponent(k) + '=' + encodeURIComponent(params[k] == null ? '' : params[k])).join('&');
+      const s = document.createElement('script');
+      let done = false;
+      const finish = (fn, arg) => { if (done) return; done = true; clearTimeout(t); delete window[cb]; if (s.parentNode) s.parentNode.removeChild(s); fn(arg); };
+      const t = setTimeout(() => finish(reject, new Error('timeout')), timeout || 12000);
+      window[cb] = (data) => finish(resolve, data);
+      s.onerror = () => finish(reject, new Error('network'));
+      s.src = url;
+      document.head.appendChild(s);
+    });
+  }
+
+  sync() {
+    if (!(this.state.endpoint || this.resolveEndpoint())) { this.setState({ sync: 'demo' }); return; }
+    this.jsonp({ action: 'bootstrap', t: Date.now() }).then((d) => {
+      if (!d || d.ok === false) throw new Error((d && d.error) || 'bad response');
+      this.setState({
+        rateCard: Array.isArray(d.rateCard) && d.rateCard.length ? d.rateCard : null,
+        dispatch: Array.isArray(d.dispatch) && d.dispatch.length ? d.dispatch : null,
+        sync: 'live', syncedAt: new Date()
+      });
+    }).catch(() => this.setState({ sync: 'offline' }));
+  }
+
+  componentDidMount() {
+    const host = document.querySelector('x-dc') || document.body;
+    host.setAttribute('data-motion', this.props.motion || 'cinematic');
+    host.setAttribute('data-ready', '');
+    const els = Array.from(document.querySelectorAll('[data-reveal]'));
+    const show = (el) => el.setAttribute('data-reveal', 'in');
+    if (this.props.motion === 'calm') { els.forEach(show); } else {
+      try {
+        const io = new IntersectionObserver((ents) => ents.forEach((e) => { if (e.isIntersecting) { show(e.target); io.unobserve(e.target); } }), { threshold: 0.08, rootMargin: '0px 0px -8% 0px' });
+        els.forEach((el) => io.observe(el));
+        this._io = io;
+      } catch (e) { els.forEach(show); }
+      this._pm = (ev) => {
+        document.querySelectorAll('[data-par]').forEach((n) => {
+          const p = n.parentElement; if (!p) return;
+          const r = p.getBoundingClientRect();
+          if (r.bottom < -200 || r.top > innerHeight + 200) return;
+          const k = parseFloat(n.getAttribute('data-par')) || 0;
+          const dx = (ev.clientX - (r.left + r.width / 2)) * k;
+          const dy = (ev.clientY - (r.top + r.height / 2)) * k * 0.45;
+          n.style.translate = dx.toFixed(1) + 'px ' + dy.toFixed(1) + 'px';
+        });
+      };
+      document.addEventListener('pointermove', this._pm, { passive: true });
+    }
+    this.setState({ endpoint: this.resolveEndpoint() }, () => {
+      this.sync();
+      const secs = Math.max(5, Number(this.props.syncSeconds) || 15);
+      this._poll = setInterval(() => this.sync(), secs * 1000);
+    });
+  }
+
+  componentWillUnmount() {
+    if (this._io) this._io.disconnect();
+    clearInterval(this._poll);
+    if (this._pm) document.removeEventListener('pointermove', this._pm);
+  }
+
+  cat() { return this.catFor(this.state.cat || this.props.defaultCategory || 'eggs'); }
+  catFor(key) {
+    const base = this.CATS[key] || this.CATS.eggs;
+    const rc = this.state.rateCard;
+    if (!rc) return base;
+    const row = rc.filter((r) => String(r.key || '').toLowerCase() === key)[0];
+    if (!row) return base;
+    const merged = Object.assign({}, base);
+    if (Number(row.rateLow) > 0) merged.lo = Number(row.rateLow);
+    if (Number(row.rateHigh) > 0) merged.hi = Number(row.rateHigh);
+    if (row.minLoad) merged.minLoad = String(row.minLoad);
+    if (row.leadTime) merged.lead = String(row.leadTime);
+    if (row.unit) merged.unit = String(row.unit);
+    return merged;
+  }
+  vol() { const c = this.cat(); const v = this.state.vol; return v == null ? c.def : Math.min(c.max, Math.max(c.min, v)); }
+
+  inr(n) { return '\u20b9' + Math.round(n).toLocaleString('en-IN'); }
+  big(n) {
+    if (n >= 1e7) return '\u20b9' + (n / 1e7).toFixed(n / 1e7 >= 10 ? 1 : 2) + ' Cr';
+    if (n >= 1e5) return '\u20b9' + (n / 1e5).toFixed(n / 1e5 >= 10 ? 1 : 2) + ' L';
+    return this.inr(n);
+  }
+  qty(v, c) {
+    if (c.kind === 'eggs') return v >= 100000 ? (v / 100000).toFixed(v / 100000 >= 10 ? 0 : 1) + ' lakh' : v.toLocaleString('en-IN');
+    return v.toLocaleString('en-IN');
+  }
+  qtyFull(v, c) { return c.kind === 'eggs' ? v.toLocaleString('en-IN') + ' eggs / month' : v.toLocaleString('en-IN') + ' tonnes / month'; }
+  rateText(c, lo, hi) { return c.kind === 'eggs' ? '\u20b9' + lo.toFixed(2) + ' – \u20b9' + hi.toFixed(2) + ' ' + c.per : this.inr(lo) + ' – ' + this.inr(hi) + ' ' + c.per; }
+  pill(a) { return a ? 'var(--color-accent)' : 'var(--color-accent-200)'; }
+  pillInk(a) { return a ? 'var(--color-bg)' : 'var(--color-accent-800)'; }
+  ago(d) { if (!d) return ''; const s = Math.max(0, Math.round((Date.now() - d.getTime()) / 1000)); return s < 60 ? s + 's ago' : Math.round(s / 60) + 'm ago'; }
+
+  submit() {
+    const st = this.state, c = this.cat(), v = this.vol(), f = this.FREQS[st.freq] || this.FREQS.monthly;
+    const lo = c.lo * (1 + f.adj), hi = c.hi * (1 + f.adj);
+    if (!(st.endpoint || this.resolveEndpoint())) {
+      this.setState({ step: 4, submitError: 'No data source connected yet. Use “Connect data source” in the footer to paste your Apps Script web-app URL, or set it once in the deployed build.' });
+      return;
+    }
+    this.setState({ sending: true, submitError: null });
+    this.jsonp({
+      action: 'enquiry', product: c.label, productKey: st.cat || this.props.defaultCategory || 'eggs',
+      volume: v, unit: c.unit, frequency: f.label, destination: st.dest,
+      organisation: st.org, contact: st.name, phone: st.phone, email: st.mail, notes: st.note,
+      estLow: Math.round(v * lo), estHigh: Math.round(v * hi), rateLow: lo, rateHigh: hi,
+      source: (typeof location !== 'undefined' ? location.hostname : '') || 'site'
+    }, 15000).then((d) => {
+      if (!d || d.ok === false) throw new Error((d && d.error) || 'save failed');
+      this.setState({ sending: false, ref: d.ref || 'YI-' + Date.now(), step: 4, submitError: null });
+    }).catch((e) => this.setState({ sending: false, step: 4, submitError: 'Could not reach the sheet (' + e.message + '). Check the web-app URL is deployed with access set to “Anyone”.' }));
+  }
+
+  configure() {
+    let cur = '';
+    try { cur = localStorage.getItem('ys_endpoint') || ''; } catch (e) {}
+    const v = prompt('Paste your Google Apps Script web-app URL (ends in /exec). Leave blank to run on demo data.', cur);
+    if (v === null) return;
+    try { if (v.trim()) localStorage.setItem('ys_endpoint', v.trim()); else localStorage.removeItem('ys_endpoint'); } catch (e) {}
+    this.setState({ endpoint: v.trim(), sync: v.trim() ? 'connecting' : 'demo', rateCard: null, dispatch: null }, () => this.sync());
+  }
+
+  renderVals() {
+    const st = this.state, c = this.cat(), v = this.vol(), f = this.FREQS[st.freq] || this.FREQS.monthly;
+    const lo = c.lo * (1 + f.adj), hi = c.hi * (1 + f.adj);
+    const sheetKey = st.sheet, sc = sheetKey ? this.CATS[sheetKey] : null;
+    const step = st.step, live = st.sync === 'live';
+    const presets = c.kind === 'eggs'
+      ? [[100000, '1 lakh'], [500000, '5 lakh'], [1500000, '15 lakh']]
+      : [[c.min, c.min + ' t'], [Math.round(c.max * 0.25 / c.step) * c.step, Math.round(c.max * 0.25 / c.step) * c.step + ' t'], [Math.round(c.max * 0.6 / c.step) * c.step, Math.round(c.max * 0.6 / c.step) * c.step + ' t']];
+    const mk = (k) => () => this.setState({ cat: k, vol: null, sheet: null, ref: null });
+    const fld = (k) => (e) => { const o = {}; o[k] = e.target.value; this.setState(o); };
+
+    const rateRows = Object.keys(this.CATS).map((k) => {
+      const cc = this.catFor(k);
+      return { label: cc.label, band: this.rateText(cc, cc.lo, cc.hi) + ' · min ' + cc.minLoad };
+    });
+
+    const waText = 'Yashika Industries enquiry — ' + c.label + ', ' + this.qtyFull(v, c) + ', ' + f.label + ', delivery to ' + st.dest + (st.ref ? ' (ref ' + st.ref + ')' : '');
+
+    return {
+      sheet: sc ? {
+        kicker: sc.kicker, title: sc.label, blurb: sc.blurb, dispatch: sc.dispatch,
+        rows: sc.rows.map((r) => ({ k: r[0], v: r[1] })).concat([
+          { k: 'Minimum load', v: this.catFor(sheetKey).minLoad },
+          { k: 'Lead time', v: this.catFor(sheetKey).lead },
+          { k: 'Rate band', v: this.rateText(this.catFor(sheetKey), this.catFor(sheetKey).lo, this.catFor(sheetKey).hi) }
+        ]),
+        toQuote: () => this.setState({ sheet: null, cat: sheetKey, vol: null, step: 2, ref: null })
+      } : null,
+      openEggs: () => this.setState({ sheet: 'eggs' }),
+      openHusk: () => this.setState({ sheet: 'husk' }),
+      openPara: () => this.setState({ sheet: 'para' }),
+      openAgri: () => this.setState({ sheet: 'agri' }),
+      closeSheet: () => this.setState({ sheet: null }),
+
+      dispatchRows: (st.dispatch || this.DEMO_DISPATCH).map((d) => ({ load: d.load || d.Load || '', dest: d.dest || d.Destination || '', status: d.status || d.Status || '' })),
+      rateRows: rateRows,
+      syncSeconds: Math.max(5, Number(this.props.syncSeconds) || 15),
+      syncBadge: live ? 'Live from the yard sheet · synced ' + this.ago(st.syncedAt)
+        : st.sync === 'connecting' ? 'Connecting to the yard sheet…'
+        : st.sync === 'offline' ? 'Sheet unreachable · showing last known' : 'Demo data · sheet not connected',
+      syncNote: live
+        ? 'Every row below is a line in the yard office spreadsheet. The office edits the sheet; this page follows within seconds — no redeploy, no developer.'
+        : 'These rows are placeholder data. Connect the Google Sheet web app and this table, the rate card and the quotation all read live from it.',
+      sourceNote: live ? 'Rates read live from the rate-card sheet.' : 'Placeholder rates — connect the sheet to price off your real rate card.',
+
+      isStep1: step === 1, isStep2: step === 2, isStep3: step === 3, isStep4: step === 4,
+      s1bg: this.pill(step >= 1), s1fg: this.pillInk(step >= 1),
+      s2bg: this.pill(step >= 2), s2fg: this.pillInk(step >= 2),
+      s3bg: this.pill(step >= 3), s3fg: this.pillInk(step >= 3),
+      next: () => this.setState((s) => ({ step: Math.min(4, s.step + 1) })),
+      back: () => this.setState((s) => ({ step: Math.max(1, s.step - 1) })),
+      restart: () => this.setState({ step: 1, vol: null, sheet: null, ref: null, submitError: null }),
+
+      pickEggs: c.label === this.CATS.eggs.label, pickHusk: c.label === this.CATS.husk.label,
+      pickPara: c.label === this.CATS.para.label, pickAgri: c.label === this.CATS.agri.label,
+      setEggs: mk('eggs'), setHusk: mk('husk'), setPara: mk('para'), setAgri: mk('agri'),
+
+      volValue: v, volMin: c.min, volMax: c.max, volStep: c.step,
+      volNum: this.qty(v, c), volUnit: c.unit,
+      volMinLabel: this.qty(c.min, c) + ' min', volMaxLabel: this.qty(c.max, c) + ' +',
+      setVol: (e) => this.setState({ vol: Number(e.target.value) }),
+      preset1Label: presets[0][1], preset2Label: presets[1][1], preset3Label: presets[2][1],
+      preset1: () => this.setState({ vol: presets[0][0] }),
+      preset2: () => this.setState({ vol: presets[1][0] }),
+      preset3: () => this.setState({ vol: presets[2][0] }),
+
+      pickOnce: st.freq === 'once', pickMonthly: st.freq === 'monthly', pickAnnual: st.freq === 'annual',
+      setOnce: () => this.setState({ freq: 'once' }),
+      setMonthly: () => this.setState({ freq: 'monthly' }),
+      setAnnual: () => this.setState({ freq: 'annual' }),
+      setDest: fld('dest'), setOrg: fld('org'), setName: fld('name'), setPhone: fld('phone'), setMail: fld('mail'), setNote: fld('note'),
+
+      qTitle: c.label,
+      qVolume: this.qtyFull(v, c),
+      qFreq: f.label,
+      qRate: this.rateText(c, lo, hi),
+      qAdj: f.adj === 0 ? 'Spot rate, no adjustment' : Math.round(f.adj * -100) + '% held against the spot band',
+      qTotal: this.big(v * lo) + ' – ' + this.big(v * hi),
+      qPerUnit: 'Ex-yard, Raipur \u00b7 ' + (c.kind === 'eggs' ? 'per egg basis' : 'per tonne basis') + ' \u00b7 lead ' + c.lead,
+      qFreight: 'Freight from Raipur to ' + st.dest + ' quoted separately on confirmation. GST as applicable.',
+      showPricing: this.props.showIndicativePricing !== false,
+
+      submit: () => this.submit(),
+      submitLabel: st.sending ? 'Writing to the sheet…' : (st.ref ? 'Send another enquiry' : 'Submit enquiry to the yard'),
+      hasRef: !!st.ref, refNo: st.ref || '',
+      showSubmitError: !!st.submitError, submitError: st.submitError || '',
+      reviewTitle: st.ref ? 'Enquiry received' : 'Ready to send',
+      reviewNote: st.ref
+        ? 'Saved to the yard office sheet with the reference below. Someone from the family reads it and comes back the same working day with a firm rate, loading slot and freight.'
+        : 'Your enquiry goes straight to the yard office sheet in Raipur. Check the numbers on the right, then submit — or send the same summary on WhatsApp.',
+      waHref: 'https://wa.me/?text=' + encodeURIComponent(waText),
+      configure: () => this.configure(),
+      configureLabel: st.endpoint ? 'Data source connected — change' : 'Connect data source'
+    };
+  }
+}
+
+</script>
+</body>
+</html>

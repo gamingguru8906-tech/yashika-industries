@@ -1,0 +1,19 @@
+# macOS
+.DS_Store
+._*
+.Spotlight-V100
+.Trashes
+
+# Design-tool scratch
+.thumbnail
+
+# Vercel
+.vercel
+
+# Node (not used, but keep it clean)
+node_modules/
+npm-debug.log*
+
+# Local secrets — never commit the Apps Script URL if you keep it in a file
+.env
+.env.local
